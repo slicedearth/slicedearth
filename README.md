@@ -1,53 +1,44 @@
 <p align="center">
-  <a href="https://www.slicedearth.dev">
-    <img
-      src="assets/slicedearth-mark.svg"
-      alt=""
-      width="72"
-      height="72"
-    />
+  <a href="https://www.slicedearth.dev/">
+    <img src="assets/slicedearth-mark.svg" width="64" height="64" alt="slicedearth portfolio">
   </a>
 </p>
 
 <h1 align="center">slicedearth</h1>
 
 <p align="center">
-  <strong>Software developer building practical tools for security, DNS, public data and the web.</strong>
+  I'm a software developer interested in cybersecurity, DNS and public data.
 </p>
 
 <p align="center">
-  <a href="https://www.slicedearth.dev">Portfolio</a>
+  <a href="https://www.slicedearth.dev/">Portfolio</a>
   &middot;
-  <a href="https://github.com/slicedearth?tab=repositories">Repositories</a>
+  <a href="https://github.com/slicedearth?tab=repositories">All repositories</a>
 </p>
-
----
 
 ## Featured projects
 
 ### [WHOISleuth](https://github.com/slicedearth/whoisleuth)
 
-A local-first console for reviewing domain, DNS, certificate, website and network evidence while keeping sources and uncertainty visible.
+Spot subtle differences in lookalike domains, from a swapped letter to an extra word like `login`. Save a case locally to compare registration details, DNS records and website content over time.
 
-`TypeScript` · `Svelte` · `Node.js`
-
-[Live application](https://www.whoisleuth.com/) · [Demo](https://www.whoisleuth.com/demo) · [Case study](https://github.com/slicedearth/whoisleuth/blob/main/docs/engineering-case-study.md)
+[Try the demo](https://www.whoisleuth.com/demo) · [Open WHOISleuth](https://www.whoisleuth.com/) · [Read the case study](https://github.com/slicedearth/whoisleuth/blob/main/docs/engineering-case-study.md)
 
 ### [ZoneSkein](https://github.com/slicedearth/zoneskein)
 
-A browser-first DNS workbench for exploring records, checking trust chains, reviewing mail policy and preparing DNS changes.
+When DNS resolvers disagree, ZoneSkein shows which records differ. Trace the records behind a website or email service and check proposed changes without publishing them.
 
-`TypeScript` · `React` · `DNS`
-
-[Live workbench](https://www.zoneskein.com/) · [Source code](https://github.com/slicedearth/zoneskein)
+[Open the workbench](https://www.zoneskein.com/) · [Explore the architecture](https://github.com/slicedearth/zoneskein/blob/main/docs/ARCHITECTURE.md)
 
 ## More projects
 
-- **[Breach Gazette](https://github.com/slicedearth/breachgazette)** — Official breach statistics, notifications and regulatory records presented with their source limitations. [Live site](https://breachgazette.netlify.app/)
-- **[ControlCurrent](https://github.com/slicedearth/controlcurrent)** — Browser support information for security controls, drawn from standards and compatibility data. [Live application](https://slicedearth.github.io/controlcurrent/)
-- **[ContractDelta AU](https://github.com/slicedearth/contract-delta-au)** — Tracks changes in published Australian Government contract records. [Live site](https://slicedearth.github.io/contract-delta-au/)
-- **[Forty Life](https://github.com/slicedearth/forty-life)** — A touch-friendly life counter for two to six tabletop players sharing one device. [Live application](https://forty-life.netlify.app/)
+- **[Breach Gazette](https://github.com/slicedearth/breachgazette)** indexes [public data breach notices](https://breachgazette.netlify.app/) and links each one to the original record.
+- **[ControlCurrent](https://github.com/slicedearth/controlcurrent)** helps web teams [check browser support](https://slicedearth.github.io/controlcurrent/) before adopting a security feature.
+- **[ContractDelta AU](https://github.com/slicedearth/contract-delta-au)** tracks [amendments to Australian Government contracts](https://slicedearth.github.io/contract-delta-au/) and links each change back to AusTender.
+- **[Forty Life](https://github.com/slicedearth/forty-life)** is a [Magic: The Gathering life counter](https://forty-life.netlify.app/) for two to six players sharing one screen.
 
-## Tools
+## Project technologies
 
-`TypeScript` · `Svelte` · `React` · `Python` · `Node.js` · `Astro` · `Playwright`
+**Web applications:** TypeScript, React, Svelte and Node.js<br>
+**Data and publishing:** Python and Astro<br>
+**Browser testing:** Playwright
